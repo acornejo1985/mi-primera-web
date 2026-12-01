@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sabores de mi Tierra | Productos regionales</title>
+  <meta name="description" content="Productos regionales artesanales: dulces, quesos, conservas, yerba mate y más. Sabores auténticos del interior, directo a tu mesa.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#inicio" aria-label="Sabores de mi Tierra, inicio">
+        <span class="logo-mark">ST</span>
+        <span class="logo-text">Sabores<small>de mi Tierra</small></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navegación principal">
+        <a href="#productos">Productos</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="cart-btn" id="cartBtn" aria-label="Ver carrito">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="cart-count" id="cartCount" aria-live="polite">0</span>
+        </button>
+        <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero" id="inicio">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Hecho en el interior · 100% artesanal</p>
+          <h1>Sabores que viajan<br>desde el interior<br>a tu mesa.</h1>
+          <p class="hero-text">
+            Dulces, quesos, conservas y bebidas elaborados por productores de la región.
+            Sin atajos, con recetas de familia y el sabor de siempre.
+          </p>
+          <div class="hero-buttons">
+            <a class="btn btn-primary" href="#productos">Ver productos</a>
+            <a class="btn btn-ghost" href="#contacto">Hacer un pedido</a>
+          </div>
+          <ul class="hero-badges">
+            <li><strong>+40</strong> productores locales</li>
+            <li><strong>Envíos</strong> a todo el país</li>
+          </ul>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-card art-card--main">
+            <span class="art-emoji">🧉</span>
+            <span class="art-label">Mate de campo</span>
+          </div>
+          <div class="art-card art-card--top">
+            <span class="art-emoji">🍯</span>
+            <span class="art-label">Miel pura</span>
+          </div>
+          <div class="art-card art-card--bottom">
+            <span class="art-emoji">🧀</span>
+            <span class="art-label">Queso artesanal</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <span class="trust-icon">🚚</span>
+          <div><strong>Envíos a todo el país</strong><p>Despachamos en 24/48 h.</p></div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon">🤝</span>
+          <div><strong>Directo del productor</strong><p>Sin intermediarios.</p></div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon">🔒</span>
+          <div><strong>Compra segura</strong><p>Pago protegido.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="products" id="productos">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Nuestra despensa</p>
+            <h2>Productos de la región</h2>
+          </div>
+          <div class="filters" role="group" aria-label="Filtrar productos por categoría">
+            <button class="chip is-active" data-filter="todos">Todos</button>
+            <button class="chip" data-filter="dulces">Dulces</button>
+            <button class="chip" data-filter="salados">Salados</button>
+            <button class="chip" data-filter="bebidas">Bebidas</button>
+            <button class="chip" data-filter="regalos">Regalos</button>
+          </div>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+
+          <article class="product-card" data-category="dulces">
+            <div class="product-media media-terracotta"><span>🍮</span></div>
+            <div class="product-body">
+              <span class="product-tag">Dulces</span>
+              <h3>Dulce de leche casero</h3>
+              <p>Repostero, cocido lento en olla de cobre. 500 g.</p>
+              <div class="product-foot">
+                <span class="price">$4.800</span>
+                <button class="add-btn" data-name="Dulce de leche casero">Agregar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="dulces">
+            <div class="product-media media-amber"><span>🍯</span></div>
+            <div class="product-body">
+              <span class="product-tag">Dulces</span>
+              <h3>Miel pura de monte</h3>
+              <p>Cruda y sin filtrar, de colmenas de la zona. 1 kg.</p>
+              <div class="product-foot">
+                <span class="price">$6.200</span>
+                <button class="add-btn" data-name="Miel pura de monte">Agregar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="dulces">
+            <div class="product-media media-rose"><span>🍪</span></div>
+            <div class="product-body">
+              <span class="product-tag">Dulces</span>
+              <h3>Alfajores de maicena</h3>
+              <p>Rellenos de dulce de leche, bañados en coco. x6.</p>
+              <div class="product-foot">
+                <span class="price">$3.900</span>
+                <button class="add-btn" data-name="Alfajores de maicena">Agregar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="salados">
+            <div class="product-media media-sand"><span>🧀</span></div>
+            <div class="product-body">
+              <span class="product-tag">Salados</span>
+              <h3>Queso de campo</h3>
+              <p>Curado, de sabor intenso y textura firme. 1 kg.</p>
+              <div class="product-foot">
+                <span class="price">$8.500</span>
+                <button class="add-btn" data-name="Queso de campo">Agregar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="salados">
+            <div class="product-media media-olive"><span>🫒</span></div>
+            <div class="product-body">
+              <span class="product-tag">Salados</span>
+              <h3>Aceitunas en salmuera</h3>
+              <p>Aceitunas verdes descarozadas, de cosecha propia. 500 g.</p>
+              <div class="product-foot">
+                <span class="price">$3.400</span>
+                <button class="add-btn" data-name="Aceitunas en salmuera">Agregar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="salados">
+            <div class="product-media media-brick"><span>🥓</span></div>
+            <div class="product-body">
+              <span class="product-tag">Salados</span>
+              <h3>Salame casero</h3>
+              <p>Elaborado con receta familiar y curado natural. 400 g.</p>
+              <div class="product-foot">
+                <span class="price">$7.900</span>
+                <button class="add-btn" data-name="Salame casero">Agregar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="bebidas">
+            <div class="product-media media-forest"><span>🧉</span></div>
+            <div class="product-body">
+              <span class="product-tag">Bebidas</span>
+              <h3>Yerba mate de campo</h3>
+              <p>Elaboración artesanal, estacionada 12 meses. 1 kg.</p>
+              <div class="product-foot">
+                <span class="price">$5.500</span>
+                <button class="add-btn" data-name="Yerba mate de campo">Agregar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="bebidas">
+            <div class="product-media media-wine"><span>🍷</span></div>
+            <div class="product-body">
+              <span class="product-tag">Bebidas</span>
+              <h3>Vino patero</h3>
+              <p>Malbec de pequeños productores, cosecha 2024. 750 ml.</p>
+              <div class="product-foot">
+                <span class="price">$9.200</span>
+                <button class="add-btn" data-name="Vino patero">Agregar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="regalos">
+            <div class="product-media media-cream"><span>🎁</span></div>
+            <div class="product-body">
+              <span class="product-tag">Regalos</span>
+              <h3>Canasta regional</h3>
+              <p>Dulce, queso, salame, yerba y miel en caja de regalo.</p>
+              <div class="product-foot">
+                <span class="price">$24.900</span>
+                <button class="add-btn" data-name="Canasta regional">Agregar</button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="nosotros">
+      <div class="container about-inner">
+        <div class="about-art" aria-hidden="true">
+          <div class="about-badge">Desde 1998</div>
+          <div class="about-emoji">🌾</div>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">Nuestra historia</p>
+          <h2>De una cocina de campo<br>a tu mesa.</h2>
+          <p>
+            Empezamos hace más de 25 años vendiendo dulces y quesos en la feria del pueblo.
+            Hoy trabajamos junto a productores de la región para que esos sabores lleguen
+            a cada rincón del país, sin perder lo que los hace únicos: lo artesanal.
+          </p>
+          <p>
+            Cada producto que ves acá tiene nombre, historia y manos que lo hicieron.
+          </p>
+          <div class="about-stats">
+            <div><strong>+25</strong><span>años de oficio</span></div>
+            <div><strong>+40</strong><span>productores</span></div>
+            <div><strong>100%</strong><span>artesanal</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contacto">
+      <div class="container contact-inner">
+        <div class="contact-copy">
+          <p class="eyebrow">Hablemos</p>
+          <h2>¿Querés hacer un pedido?</h2>
+          <p>Contanos qué necesitás y te armamos una propuesta a medida. También hacemos envíos por correo y entregas en la zona.</p>
+          <ul class="contact-list">
+            <li><span>📱</span> WhatsApp: <a href="https://wa.me/5490000000000">+54 9 000 000-0000</a></li>
+            <li><span>✉️</span> <a href="mailto:hola@saboresdemitierra.com">hola@saboresdemitierra.com</a></li>
+            <li><span>📍</span> Mercado Regional, Local 4</li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="field">
+            <label for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" type="text" placeholder="Tu nombre" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="tu@email.com" required>
+          </div>
+          <div class="field">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Contanos qué productos te interesan..." required></textarea>
+          </div>
+          <button class="btn btn-primary btn-full" type="submit">Enviar mensaje</button>
+          <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-mark">ST</span>
+        <p>Sabores de mi Tierra<br><small>Productos regionales artesanales</small></p>
+      </div>
+      <nav class="footer-nav" aria-label="Navegación del pie">
+        <a href="#productos">Productos</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <p class="footer-copy">© <span id="year"></span> Sabores de mi Tierra. Hecho con cariño en el interior.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
