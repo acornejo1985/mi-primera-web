@@ -210,6 +210,18 @@ h2 {
   margin-top: 0.25rem;
 }
 
+.logo-by {
+  display: block;
+  font-family: var(--fuente-texto);
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--terracota);
+  margin-top: 0.18rem;
+  white-space: nowrap;
+}
+
 .nav {
   display: flex;
   gap: 1.8rem;
